@@ -1,0 +1,26 @@
+CthulHue
+By Sarah at Labcraft Studio
+Original: https://github.com/LabcraftStudio/CthulHue
+Original site: https://labcraftstudio.github.io/CthulHue/
+
+This is a modified copy of CthulHue.
+Modified: 26 November 2026
+
+What changed: offline installation for personal use. This copy adds a web app
+manifest, home-screen icons, Apple web-app meta tags, and a service worker
+that stores the app and its assets on the device. Painting, mixing and export
+are unchanged. build.py also writes sw.js.
+
+License: GNU Affero General Public License v3.0. The license text is the file
+LICENSE, unchanged from the original project. If you share a changed version,
+including running it as a website, you must share its source under the same
+license. The original source is at the GitHub link above. The source of this
+modified copy is published with it (build.py, src/ and LICENSE).
+
+Third-party components in lib/ keep their own licenses:
+  three.js (MIT)
+  three-mesh-bvh by Garrett Johnson (MIT)
+  JSZip (MIT or GPLv3)
+
+The sample model samples/octopus.zip was modeled by Sarah at Labcraft Studio.
+Not affiliated with or endorsed by Bambu Lab, Snapmaker, Flashforge or Polymaker.
